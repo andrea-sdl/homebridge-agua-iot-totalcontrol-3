@@ -1,0 +1,14 @@
+{
+  "pluginAlias": "Extraflame",
+  "pluginType": "accessory",
+  "singular": true,
+  "schema": {
+    "type": "object",
+    "required": ["name", "stoveName"],
+    "properties": {
+      "name": { "title": "Apple Home name", "type": "string", "default": "Pellet Stove" },
+      "stoveName": { "title": "Exact stove name in Total Control 3.0", "type": "string", "minLength": 1 },
+      "pollSeconds": { "title": "Seconds between readings", "type": "integer", "minimum": 120, "maximum": 1800, "default": 300 }
+    }
+  }
+}
