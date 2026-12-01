@@ -5,7 +5,7 @@
   "description": "HomeKit thermostat for Extraflame Total Control 3.0 pellet stoves",
   "license": "MIT",
   "author": "Andrea Grassi",
-  "repository": "github:andrea-sdl/homebridge-extraflame",
+  "repository": "github:andrea-sdl/homebridge-agua-iot-totalcontrol-3",
   "keywords": ["homebridge-plugin", "extraflame", "agua-iot"],
   "type": "module",
   "main": "src/index.js",

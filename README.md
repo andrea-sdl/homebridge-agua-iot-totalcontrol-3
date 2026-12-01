@@ -1,6 +1,8 @@
-# Homebridge Extraflame
+# Homebridge for Agua IOT and Total Control 3.0
 
 Control one La Nordica-Extraflame pellet stove from Apple Home through its Total Control 3.0 account. The accessory exposes room temperature, target temperature, and Heat/Off. The plugin uses the Agua cloud and needs internet access.
+
+I built this plugin because I wanted to control my own Extraflame Angelica from Apple Home. I maintain it for my own setup and can’t promise support, fixes, or compatibility with other stoves. You’re welcome to fork it, adapt it, and use it under the [MIT license](LICENSE).
 
 This private preview targets the Angelica. Homebridge loading and the protocol tests have been verified. Compatibility with a physical Angelica still needs confirmation. Total Control 1.x and 2.0 use a different platform.
 
