@@ -4,18 +4,19 @@ Control one La Nordica-Extraflame pellet stove from Apple Home through its Total
 
 I built this plugin because I wanted to control my own Extraflame Angelica from Apple Home. I maintain it for my own setup and can’t promise support, fixes, or compatibility with other stoves. You’re welcome to fork it, adapt it, and use it under the [MIT license](LICENSE).
 
-This private preview targets the Angelica. Homebridge loading and the protocol tests have been verified. Compatibility with a physical Angelica still needs confirmation. Total Control 1.x and 2.0 use a different platform.
+Homebridge loading and the protocol tests have been verified. Compatibility with a physical Angelica still needs confirmation. Total Control 1.x and 2.0 use a different platform.
 
-## Install the private preview
+## Installation
 
-Use Homebridge 2.5.1 or a later 2.x version on Node 22.12 or newer in the 22.x line, 24.x, or 26.x. On the bridge host, clone this private repository using your GitHub account. From the checkout, run:
+On the bridge host, use the same npm installation as Homebridge. Install from the public repository:
 
 ```sh
-npm pack
-npm install -g ./homebridge-extraflame-0.1.0.tgz
+npm install -g https://github.com/andrea-sdl/homebridge-agua-iot-totalcontrol-3/archive/refs/heads/main.tar.gz
 ```
 
-Use the same npm installation prefix as Homebridge. A container installation must have the package installed inside the container. This package has no runtime dependencies or build step.
+For Docker, run the command inside the Homebridge container. The plugin requires Homebridge 2.5.1 or later in the 2.x series and Node 22.12+ (22.x), 24.x, or 26.x.
+
+## Configuration
 
 1. Open Homebridge UI and locate the **storage path** in the system information. As the account that runs Homebridge, create a file named `extraflame-credentials.json` in that directory. On Linux or macOS, set `umask 077` before creating the file and run `chmod 600 extraflame-credentials.json` in that directory. Enter the following fields using a local editor:
 
